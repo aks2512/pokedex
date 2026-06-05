@@ -2,22 +2,23 @@ name: CI main branch
 
 on:
   push:
-    branches: [ "main" ]
+    branches: ['main']
   pull_request:
-    branches: [ "main" ]
+    branches: ['main']
 jobs:
   build-and-test:
     runs-on: ubuntu-latest
     steps:
-    - name: download code
-      uses: actions/checkout@v4
-    - name: config node
-      uses: actions/setup-node@v4
-      with:
-        node-version: '24.14.0'
-    - name: install dependencies
-      run: npm install
-    # - name: run tests
-    #   run: npm test
-    - name: run linter
-      run: npm run lint
+      - name: download code
+        uses: actions/checkout@v4
+      - name: config node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24.14.0'
+          cache: 'yarn'
+      - name: active corepack
+        run: corepack enable
+      - name: install dependencies
+        run: yarn
+      - name: run linter
+        run: yarn lint
