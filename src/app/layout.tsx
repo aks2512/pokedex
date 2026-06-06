@@ -1,8 +1,8 @@
 import React from 'react';
 import type { Metadata } from 'next';
 import { urw_geometric } from '../styles/fonts';
-import './globals.css';
 import Header from '@/components/Header/Header';
+import './globals.css';
 
 export const metadata: Metadata = {
   title: 'Pokedex Web',
