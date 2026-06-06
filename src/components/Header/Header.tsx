@@ -10,11 +10,12 @@ const Header = () => {
           height={100}
           src="/img/logos/logo.png"
           alt="Pokedex Logo"
+          loading="eager"
         />
         <nav>
           <ul className="flex gap-4">
             <li>
-              <Link href="">Pokémons</Link>
+              <Link href="/">Pokémons</Link>
             </li>
             <li>
               <Link href="/itens">Itens</Link>
