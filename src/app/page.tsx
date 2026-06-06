@@ -1,4 +1,3 @@
-import Header from '@/components/Header/Header';
 import { PaginatedResponse } from '@/interfaces/Pokemon';
 import axios from 'axios';
 import Image from 'next/image';

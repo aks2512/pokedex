@@ -19,7 +19,7 @@ jobs:
       - name: active corepack
         run: corepack enable
       - name: install dependencies
-        run: yarn
+        run: yarn install --frozen-lockfile
       - name: run linter
         run: yarn lint
         working-directory: ./src
