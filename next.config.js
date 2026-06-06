@@ -1,12 +1,9 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  // output: 'export',
   images: {
-    unoptimized: true, // Se for true, não precisa estruturar remotePatterns.
+    unoptimized: true,
   },
-  // experimental: {
-  //   reactCompiler: true,
-  // },
 };
 
-module.exports = nextConfig;
+// Mude para esta linha:
+export default nextConfig;
