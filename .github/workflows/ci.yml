@@ -1,0 +1,25 @@
+name: CI main branch
+
+on:
+  push:
+    branches: ['main']
+  pull_request:
+    branches: ['main']
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: download code
+        uses: actions/checkout@v4
+      - name: config node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24.14.0'
+          cache: 'yarn'
+      - name: active corepack
+        run: corepack enable
+      - name: install dependencies
+        run: yarn install --frozen-lockfile
+      - name: run linter
+        run: yarn lint
+        working-directory: ./src

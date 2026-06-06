@@ -1,7 +1,11 @@
-/* eslint-disable @typescript-eslint/no-unused-vars */
+ 
 /** @type {import('next').NextConfig} */
-const nextConfig = {
+export const nextConfig = {
   output: 'export',
+  eslint: {
+    // Remova ou adicione pastas de acordo com a estrutura do seu projeto
+    dirs: ['.'],
+  },
   images: {
     unoptimized: true,
     images: {
