@@ -1,8 +1,9 @@
 import React from 'react';
 import type { Metadata } from 'next';
-import { urw_geometric } from '../styles/fonts';
 import Header from '@/components/Header/Header';
 import './globals.css';
+import { ibm_plex_sans } from '@/styles/fonts';
+import { twMerge } from 'tailwind-merge';
 
 export const metadata: Metadata = {
   title: 'Pokedex Web',
@@ -15,10 +16,13 @@ const RootLayout = ({
   children: React.ReactNode;
 }>) => {
   return (
-    <html lang="pt">
-      <body suppressHydrationWarning className={urw_geometric.className}>
+    <html lang="pt" data-scroll-behavior="smooth">
+      <body
+        suppressHydrationWarning
+        className={twMerge('bg-[#FFFAF8] h-dvh', ibm_plex_sans.className)}
+      >
         <Header />
-        <div className="max-w-7xl mx-auto! mt-4! w-full h-dvh">{children}</div>
+        <div className="max-w-7xl mx-auto! p-8! w-full">{children}</div>
       </body>
     </html>
   );

@@ -1,47 +1,7 @@
-import LocalFont from 'next/font/local';
+import { IBM_Plex_Sans } from 'next/font/google';
 
-export const urw_geometric = LocalFont({
-  src: [
-    {
-      path: '../fonts/URWGeometricBlack.otf',
-      weight: '900',
-      style: 'normal',
-    },
-    {
-      path: '../fonts/URWGeometricExtraBold.otf',
-      weight: '800',
-      style: 'normal',
-    },
-    {
-      path: '../fonts/URWGeometricBold.otf',
-      weight: '700',
-      style: 'normal',
-    },
-    {
-      path: '../fonts/URWGeometricSemiBold.otf',
-      weight: '600',
-      style: 'normal',
-    },
-    {
-      path: '../fonts/URWGeometricMedium.otf',
-      weight: '500',
-      style: 'normal',
-    },
-    {
-      path: '../fonts/URWGeometricRegular.otf',
-      weight: '400',
-      style: 'normal',
-    },
-    {
-      path: '../fonts/URWGeometricLight.otf',
-      weight: '300',
-      style: 'normal',
-    },
-    {
-      path: '../fonts/URWGeometricExtraLight.otf',
-      weight: '200',
-      style: 'normal',
-    },
-  ],
-  variable: '--font-urw-geometric',
+export const ibm_plex_sans = IBM_Plex_Sans({
+  subsets: ['latin'],
+  variable: '--font-ibm-plex-sans',
+  weight: ['300', '400', '500', '600', '700'],
 });

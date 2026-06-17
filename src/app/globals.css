@@ -1,37 +1,15 @@
 @import 'tailwindcss';
 
 @theme {
-  --color-primary: #58813d;
-  --color-primary80: #81b660;
-  --color-primary60: #9eca84;
-  --color-primary40: #b4db9d;
-  --color-primary20: #c6e8b2;
-  --color-secondary: #88c932;
-  --color-secondary80: #a0d45b;
-  --color-secondary60: #b8df84;
-  --color-secondary40: #cfe9ad;
-  --color-secondary20: #e7f4d6;
-  --color-tertiary: #ff9d00;
-  --color-tertiary80: #ffb133;
-  --color-tertiary60: #ffc466;
-  --color-tertiary40: #ffd899;
-  --color-tertiary20: #ffebcc;
-  --color-neutral: #202020;
-  --color-neutral80: #616161;
-  --color-neutral60: #8b8b8b;
-  --color-neutral40: #b9b9b9;
-  --color-neutral20: #cdcdcd;
-  --color-gray: #b7b9c5;
-  --color-gray2: #d1d0d0;
-  --color-gray3: #4b4d5a;
-  --color-success: #58813d;
-  --color-success2: #9ecc9e;
-  --color-alert: #e4cb31;
-  --color-alert2: #f9f4d5;
-  --color-warning: #e14232;
-  --color-warning2: #f6c6c2;
+  --color-primary: #fbfaf6;
+  --color-blue100: #020618;
+  --color-blue80: #62748e;
+  --color-gray100: #e2e8f0;
+  --color-gray80: #e2e8f0;
+  --color-gray60: #f1f5f9;
+  --color-red100: #c53637;
   --color-white: #ffffff;
-  --color-white2: #fefefe;
+  --color-white2: #f8fafc;
   --color-black: #000000;
 }
 
@@ -43,8 +21,6 @@
   box-sizing: border-box;
 }
 * {
-  scroll-behavior: smooth;
-
   &::-webkit-scrollbar {
     width: 0.75rem;
     height: 0.75rem;
@@ -52,14 +28,13 @@
   }
 
   &::-webkit-scrollbar-thumb {
-    background-color: var(--color-primary);
+    background-color: var(--color-gray100);
     border-radius: 0.5rem;
-    border: 2px solid var(--color-primary20);
+    border: 2px solid var(--color-primary);
   }
 
   &::-webkit-scrollbar-track {
-    background-color: var(--color-primary20);
-    border-radius: 0.5rem;
+    background-color: var(--color-primary);
     padding: 0.125rem;
   }
 }
@@ -78,6 +53,26 @@
 .no-scrollbar {
   -ms-overflow-style: none; /* IE and Edge */
   scrollbar-width: none; /* Firefox */
+}
+
+.title {
+  font-size: 2.25rem;
+  font-weight: 700;
+  line-height: 2rem;
+}
+
+.subtitle {
+  font-size: 1.125rem;
+  font-weight: 400;
+}
+.paragraph {
+  font-size: 1.25rem;
+}
+
+.description {
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 2rem;
 }
 
 input::-webkit-outer-spin-button,
