@@ -20,7 +20,6 @@ const Header = () => {
             height={50}
             src="/img/logos/logo.svg"
             alt="Pokedex Logo"
-            loading="eager"
           />
           <span className="hidden sm:block title text-blue100">Pokedex</span>
         </Link>
@@ -31,7 +30,7 @@ const Header = () => {
                 <Link
                   href={link.url}
                   className={twMerge(
-                    'paragraph text-blue100',
+                    'paragraph text-blue100 transition-all',
                     selected_link === link.url.replace('/', '') && 'font-bold',
                   )}
                 >
