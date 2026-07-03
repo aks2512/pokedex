@@ -36,13 +36,13 @@ const Pagination = ({
         href={nextLink}
         className="flex px-4! py-2.5! rounded-lg justify-center items-center h-10 gap-2 disabled:bg-blue100/50  bg-blue100 text-[14px] font-semibold text-white2 hover:opacity-80 transition-all"
       >
+        Próxima
         <Image
           width={16}
           height={16}
           src="/img/icons/pagination_next_arrow.svg"
           alt=""
         />
-        Próxima
       </Link>
     </div>
   );
