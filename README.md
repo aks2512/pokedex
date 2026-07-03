@@ -2,8 +2,8 @@
 
 ## Links
 
-- Netlify(https://pokedex-jaf.netlify.app/)
-- Figma(figma.com/design/QacHw1GQjSudd6o5hu4syK/Pokedex?t=Zg3IcXClu4LbfgXO-0)
+- [Netlify](https://pokedex-jaf.netlify.app)
+- [Figma](https://www.figma.com/design/QacHw1GQjSudd6o5hu4syK/Pokedex?node-id=0-1&p=f&t=Zg3IcXClu4LbfgXO-0)
 
 ## Projeto
 
@@ -23,6 +23,7 @@ Projeto desenvolvido para teste, implementação de conceitos, uso de biblioteca
 
 ## Estrutura do projeto
 
+```text
 ├───public
 │ └───img
 │ ├───icons
@@ -53,3 +54,4 @@ Projeto desenvolvido para teste, implementação de conceitos, uso de biblioteca
 ├───styles
 ├───utils
 └───validations
+```
