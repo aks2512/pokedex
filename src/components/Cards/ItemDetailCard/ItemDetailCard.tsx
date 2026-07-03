@@ -21,42 +21,43 @@ const ItemDetailCard = ({ item }: Props) => {
           src={item.sprites.default as string}
           alt={item.name}
           className="rounded-full bg-gray60/50 flex items-center justify-center object-contain"
+          unoptimized
+          loading="eager"
         />
         <div className="w-full flex justify-start items-center gap-2.5 overflow-x-auto">
           {item.attributes.map(attribute => (
             <span
               key={attribute.name}
-              className="bg-red100 rounded-lg px-2! py-0.5! text-[18px] font-semibold text-white whitespace-nowrap"
+              className="bg-red100 capitalize rounded-lg px-2! py-0.5! text-[18px] font-medium text-white whitespace-nowrap"
             >
               {attribute.name}
             </span>
           ))}
         </div>
-        <p className="w-full text-start text-[12px] text-blue100 font-normal">
-          There is a plant seed on its back right from the day this Pokémon is
-          born. The seed slowly grows larger.
+        <p className="w-full text-start text-[14px] text-blue100 font-normal">
+          {item.flavor_text_entries?.[0]?.text}
         </p>
         <div className="w-full sm:w-max h-max grid grid-cols-1 sm:grid-cols-3">
           <div className="p-4! min-w-32.5 flex flex-col gap-1 items-center justify-center">
-            <span className="text-[10px] text-blue100 font-normal">
+            <span className="text-[12px] text-blue100 font-normal">
               {item.cost || 0}
             </span>
-            <span className="text-[8px] text-blue80 font-medium">Custo</span>
+            <span className="text-[14px] text-blue80 font-medium">Custo</span>
           </div>
           <div className="p-4! min-w-32.5 flex flex-col gap-1 items-center justify-center border-y border-x-0 sm:border-y-0 sm:border-x border-blue80/25">
-            <span className="text-[10px] text-blue100 font-normal">
+            <span className="text-[12px] text-blue100 font-normal">
               {item.fling_power || 0}
             </span>
-            <span className="text-[8px] text-blue80 font-medium">
+            <span className="text-[14px] text-blue80 font-medium">
               Poder de Arremesso
             </span>
           </div>
           <div className="p-4! min-w-32.5 flex flex-col gap-1 items-center justify-center">
-            <span className="text-[10px] text-blue100 font-normal">
+            <span className="text-[12px] text-blue100 font-normal">
               {item.fling_effect?.name || 'Nenhum'}
             </span>
 
-            <span className="text-[8px] text-blue80 font-medium">
+            <span className="text-[14px] text-blue80 font-medium">
               Efeito de Arremesso
             </span>
           </div>

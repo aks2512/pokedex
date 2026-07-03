@@ -21,7 +21,7 @@ const SearchBar = ({ placeholder, prefix }: Props) => {
   return (
     <form
       onSubmit={handleSubmit(onSubmit)}
-      className="w-full p-4! flex items-center gap-2 justify-between rounded-lg border border-gray80/25 bg-white"
+      className="w-full p-4! flex items-center gap-2 justify-between rounded-lg border border-gray80/75 hover:border-blue80 focus-within:border-blue80 bg-white transition-all"
     >
       <input
         placeholder={placeholder || 'Pesquise pelo nome'}

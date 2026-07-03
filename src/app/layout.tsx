@@ -22,7 +22,9 @@ const RootLayout = ({
         className={twMerge('bg-[#FFFAF8] h-dvh', ibm_plex_sans.className)}
       >
         <Header />
-        <div className="max-w-7xl mx-auto! p-8! w-full">{children}</div>
+        <main className="overflow-hidden">
+          <div className="max-w-7xl mx-auto! p-8! w-full">{children}</div>
+        </main>
       </body>
     </html>
   );
